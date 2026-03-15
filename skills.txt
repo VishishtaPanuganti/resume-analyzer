@@ -1,0 +1,16 @@
+python
+machine learning
+deep learning
+data analysis
+pandas
+numpy
+scikit-learn
+tensorflow
+pytorch
+nlp
+sql
+power bi
+tableau
+streamlit
+statistics
+data visualization
