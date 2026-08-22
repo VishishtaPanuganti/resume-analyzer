@@ -1,0 +1,660 @@
+{
+  "Programming Languages": {
+    "C": ["c programming", "c language"],
+    "C++": ["c++", "cpp", "cplusplus"],
+    "C#": ["c#", "c sharp", "csharp"],
+    "Java": ["java"],
+    "Python": ["python", "python3"],
+    "JavaScript": ["javascript", "js", "ecmascript"],
+    "TypeScript": ["typescript", "ts"],
+    "R": ["r programming", "r language"],
+    "Go": ["golang", "go language"],
+    "Rust": ["rust"],
+    "Kotlin": ["kotlin"],
+    "Swift": ["swift"],
+    "PHP": ["php"],
+    "Ruby": ["ruby"],
+    "Scala": ["scala"],
+    "MATLAB": ["matlab"],
+    "Dart": ["dart"],
+    "Shell Scripting": ["shell scripting", "shell script", "bash scripting"],
+    "Bash": ["bash"],
+    "PowerShell": ["powershell"]
+  },
+
+  "Data Structures and Algorithms": {
+    "Data Structures": ["data structures", "data structure"],
+    "Algorithms": ["algorithms", "algorithm"],
+    "Data Structures and Algorithms": [
+      "data structures and algorithms",
+      "data structures & algorithms",
+      "dsa"
+    ],
+    "Arrays": ["arrays", "array"],
+    "Linked Lists": ["linked lists", "linked list"],
+    "Stacks": ["stacks", "stack"],
+    "Queues": ["queues", "queue"],
+    "Trees": ["trees", "tree data structures"],
+    "Binary Trees": ["binary trees", "binary tree"],
+    "Binary Search Trees": ["binary search trees", "bst"],
+    "AVL Trees": ["avl trees", "avl tree"],
+    "Graphs": ["graphs", "graph algorithms"],
+    "Hashing": ["hashing", "hash tables", "hash table"],
+    "Heaps": ["heaps", "heap"],
+    "Sorting Algorithms": ["sorting algorithms", "sorting"],
+    "Searching Algorithms": ["searching algorithms", "search algorithms"],
+    "Dynamic Programming": ["dynamic programming", "dp"],
+    "Greedy Algorithms": ["greedy algorithms", "greedy algorithm"],
+    "Divide and Conquer": ["divide and conquer"],
+    "Recursion": ["recursion", "recursive algorithms"],
+    "Backtracking": ["backtracking"],
+    "Time Complexity": ["time complexity", "asymptotic complexity"],
+    "Space Complexity": ["space complexity"],
+    "Big O": ["big o", "big-o", "o notation"]
+  },
+
+  "Computer Science Fundamentals": {
+    "Operating Systems": [
+      "operating systems",
+      "operating system",
+      "os"
+    ],
+    "Computer Networks": [
+      "computer networks",
+      "computer network",
+      "cn"
+    ],
+    "Database Management Systems": [
+      "database management systems",
+      "database management system",
+      "dbms"
+    ],
+    "Object-Oriented Programming": [
+      "object oriented programming",
+      "object-oriented programming",
+      "oop"
+    ],
+    "Computer Architecture": [
+      "computer architecture",
+      "computer organization"
+    ],
+    "Computer Organization": [
+      "computer organization",
+      "computer architecture and organization"
+    ],
+    "Compiler Design": ["compiler design", "compiler construction"],
+    "Theory of Computation": [
+      "theory of computation",
+      "automata theory"
+    ],
+    "Operating System Concepts": [
+      "process management",
+      "memory management",
+      "file systems",
+      "process scheduling"
+    ],
+    "Concurrency": [
+      "concurrency",
+      "concurrent programming"
+    ],
+    "Multithreading": [
+      "multithreading",
+      "multi-threading",
+      "multithreaded programming"
+    ],
+    "Distributed Systems": [
+      "distributed systems",
+      "distributed system"
+    ],
+    "System Design": [
+      "system design",
+      "system architecture"
+    ],
+    "Low Level Design": [
+      "low level design",
+      "low-level design",
+      "lld"
+    ],
+    "High Level Design": [
+      "high level design",
+      "high-level design",
+      "hld"
+    ]
+  },
+
+  "Databases": {
+    "SQL": ["sql"],
+    "MySQL": ["mysql"],
+    "PostgreSQL": ["postgresql", "postgres"],
+    "SQLite": ["sqlite"],
+    "Oracle Database": ["oracle database", "oracle db"],
+    "Microsoft SQL Server": [
+      "sql server",
+      "microsoft sql server",
+      "mssql"
+    ],
+    "MongoDB": ["mongodb", "mongo db"],
+    "Redis": ["redis"],
+    "Cassandra": ["cassandra"],
+    "DynamoDB": ["dynamodb", "amazon dynamodb"],
+    "Firebase": ["firebase", "firebase firestore"],
+    "NoSQL": ["nosql", "no sql"],
+    "Database Design": ["database design"],
+    "Database Normalization": [
+      "database normalization",
+      "normalization"
+    ],
+    "Database Indexing": [
+      "database indexing",
+      "indexing"
+    ],
+    "Transactions": [
+      "database transactions",
+      "transactions"
+    ],
+    "ACID": ["acid properties", "acid"],
+    "Stored Procedures": ["stored procedures", "stored procedure"],
+    "Triggers": ["database triggers", "triggers"]
+  },
+
+  "Web Development": {
+    "HTML": ["html", "html5"],
+    "CSS": ["css", "css3"],
+    "JavaScript": ["javascript", "js"],
+    "TypeScript": ["typescript", "ts"],
+    "React": ["react", "react.js", "reactjs"],
+    "Next.js": ["next.js", "nextjs"],
+    "Angular": ["angular", "angular.js"],
+    "Vue.js": ["vue", "vue.js", "vuejs"],
+    "Node.js": ["node.js", "nodejs", "node"],
+    "Express.js": ["express.js", "expressjs", "express"],
+    "Flask": ["flask"],
+    "FastAPI": ["fastapi", "fast api"],
+    "Django": ["django"],
+    "Spring Boot": ["spring boot"],
+    "Bootstrap": ["bootstrap"],
+    "Tailwind CSS": ["tailwind", "tailwind css"],
+    "REST API": [
+      "rest api",
+      "rest apis",
+      "restful api",
+      "restful apis"
+    ],
+    "GraphQL": ["graphql"],
+    "WebSockets": ["websockets", "websocket"],
+    "Frontend Development": [
+      "frontend development",
+      "front-end development",
+      "frontend"
+    ],
+    "Backend Development": [
+      "backend development",
+      "back-end development",
+      "backend"
+    ],
+    "Full Stack Development": [
+      "full stack development",
+      "full-stack development",
+      "full stack"
+    ],
+    "Responsive Design": [
+      "responsive design",
+      "responsive web design"
+    ]
+  },
+
+  "AI, Machine Learning and Data Science": {
+    "Artificial Intelligence": [
+      "artificial intelligence",
+      "ai"
+    ],
+    "Machine Learning": [
+      "machine learning",
+      "ml"
+    ],
+    "Deep Learning": [
+      "deep learning",
+      "dl"
+    ],
+    "Supervised Learning": [
+      "supervised learning"
+    ],
+    "Unsupervised Learning": [
+      "unsupervised learning"
+    ],
+    "Reinforcement Learning": [
+      "reinforcement learning",
+      "rl"
+    ],
+    "Scikit-learn": [
+      "scikit-learn",
+      "scikit learn",
+      "sklearn"
+    ],
+    "TensorFlow": ["tensorflow"],
+    "Keras": ["keras"],
+    "PyTorch": ["pytorch"],
+    "XGBoost": ["xgboost"],
+    "LightGBM": ["lightgbm"],
+    "CatBoost": ["catboost"],
+    "Pandas": ["pandas"],
+    "NumPy": ["numpy"],
+    "SciPy": ["scipy"],
+    "Matplotlib": ["matplotlib"],
+    "Seaborn": ["seaborn"],
+    "Plotly": ["plotly"],
+    "OpenCV": ["opencv", "cv2"],
+    "Machine Learning Pipelines": [
+      "machine learning pipelines",
+      "ml pipelines"
+    ],
+    "Feature Engineering": ["feature engineering"],
+    "Feature Selection": ["feature selection"],
+    "Model Evaluation": ["model evaluation"],
+    "Cross Validation": [
+      "cross validation",
+      "cross-validation"
+    ],
+    "Hyperparameter Tuning": [
+      "hyperparameter tuning",
+      "hyperparameter optimization"
+    ],
+    "Model Deployment": ["model deployment"],
+    "Model Interpretability": [
+      "model interpretability",
+      "model explainability"
+    ],
+    "Explainable AI": [
+      "explainable ai",
+      "xai"
+    ],
+    "Statistics": [
+      "statistics",
+      "statistical analysis"
+    ],
+    "Probability": [
+      "probability",
+      "probability theory"
+    ],
+    "Data Analysis": [
+      "data analysis",
+      "data analytics"
+    ],
+    "Data Science": [
+      "data science"
+    ],
+    "Exploratory Data Analysis": [
+      "exploratory data analysis",
+      "eda"
+    ],
+    "Data Visualization": [
+      "data visualization",
+      "data visualisation"
+    ],
+    "Time Series Analysis": [
+      "time series analysis",
+      "time series"
+    ],
+    "Regression": ["regression"],
+    "Classification": ["classification"],
+    "Clustering": ["clustering"],
+    "Natural Language Processing": [
+      "natural language processing",
+      "nlp"
+    ],
+    "Computer Vision": [
+      "computer vision",
+      "cv"
+    ],
+    "Recommendation Systems": [
+      "recommendation systems",
+      "recommender systems"
+    ]
+  },
+
+  "Generative AI and NLP": {
+    "Generative AI": [
+      "generative ai",
+      "gen ai",
+      "genai"
+    ],
+    "Large Language Models": [
+      "large language models",
+      "large language model",
+      "llm",
+      "llms"
+    ],
+    "Natural Language Processing": [
+      "natural language processing",
+      "nlp"
+    ],
+    "Transformers": [
+      "transformers",
+      "transformer models"
+    ],
+    "BERT": ["bert"],
+    "GPT": ["gpt", "generative pre-trained transformer"],
+    "Llama": ["llama", "llama models"],
+    "Hugging Face": [
+      "hugging face",
+      "huggingface"
+    ],
+    "LangChain": ["langchain"],
+    "LlamaIndex": ["llamaindex", "llama index"],
+    "Retrieval Augmented Generation": [
+      "retrieval augmented generation",
+      "retrieval-augmented generation",
+      "rag"
+    ],
+    "Vector Databases": [
+      "vector databases",
+      "vector database"
+    ],
+    "FAISS": ["faiss"],
+    "Pinecone": ["pinecone"],
+    "ChromaDB": ["chromadb", "chroma db"],
+    "Embeddings": [
+      "embeddings",
+      "text embeddings",
+      "sentence embeddings"
+    ],
+    "Semantic Search": ["semantic search"],
+    "Prompt Engineering": ["prompt engineering"],
+    "Fine Tuning": [
+      "fine tuning",
+      "fine-tuning"
+    ],
+    "Parameter Efficient Fine Tuning": [
+      "parameter efficient fine tuning",
+      "peft"
+    ],
+    "LoRA": ["lora"],
+    "QLoRA": ["qlora"],
+    "Text Classification": ["text classification"],
+    "Named Entity Recognition": [
+      "named entity recognition",
+      "ner"
+    ],
+    "Sentiment Analysis": ["sentiment analysis"],
+    "Text Summarization": ["text summarization"],
+    "Question Answering": [
+      "question answering",
+      "question answering systems"
+    ]
+  },
+
+  "Cloud and DevOps": {
+    "AWS": [
+      "aws",
+      "amazon web services"
+    ],
+    "Microsoft Azure": [
+      "azure",
+      "microsoft azure"
+    ],
+    "Google Cloud": [
+      "google cloud",
+      "google cloud platform",
+      "gcp"
+    ],
+    "Docker": ["docker"],
+    "Kubernetes": [
+      "kubernetes",
+      "k8s"
+    ],
+    "Git": ["git"],
+    "GitHub": ["github"],
+    "GitLab": ["gitlab"],
+    "Bitbucket": ["bitbucket"],
+    "Version Control": [
+      "version control",
+      "version control systems"
+    ],
+    "CI/CD": [
+      "ci/cd",
+      "cicd",
+      "continuous integration",
+      "continuous deployment"
+    ],
+    "Jenkins": ["jenkins"],
+    "GitHub Actions": ["github actions"],
+    "Terraform": ["terraform"],
+    "Ansible": ["ansible"],
+    "Linux": ["linux"],
+    "Unix": ["unix"],
+    "Nginx": ["nginx"],
+    "Apache": ["apache"],
+    "Microservices": [
+      "microservices",
+      "microservice architecture"
+    ],
+    "Serverless": ["serverless"],
+    "AWS EC2": ["ec2", "aws ec2"],
+    "AWS S3": ["s3", "aws s3"],
+    "AWS Lambda": ["lambda", "aws lambda"],
+    "Azure Functions": ["azure functions"],
+    "Google Cloud Run": ["cloud run"]
+  },
+
+  "Data Engineering": {
+    "ETL": [
+      "etl",
+      "extract transform load"
+    ],
+    "ELT": [
+      "elt",
+      "extract load transform"
+    ],
+    "Apache Spark": [
+      "apache spark",
+      "spark"
+    ],
+    "PySpark": ["pyspark"],
+    "Apache Kafka": [
+      "apache kafka",
+      "kafka"
+    ],
+    "Apache Airflow": [
+      "apache airflow",
+      "airflow"
+    ],
+    "Hadoop": ["hadoop"],
+    "Hive": ["hive"],
+    "Databricks": ["databricks"],
+    "Data Warehousing": [
+      "data warehousing",
+      "data warehouse"
+    ],
+    "Data Pipelines": [
+      "data pipelines",
+      "data pipeline"
+    ],
+    "Big Data": ["big data"],
+    "Apache Flink": ["apache flink", "flink"]
+  },
+
+  "Software Engineering": {
+    "Software Development": [
+      "software development"
+    ],
+    "Software Engineering": [
+      "software engineering"
+    ],
+    "Agile": [
+      "agile",
+      "agile methodology"
+    ],
+    "Scrum": ["scrum"],
+    "Kanban": ["kanban"],
+    "Code Review": [
+      "code review",
+      "code reviews"
+    ],
+    "Debugging": [
+      "debugging",
+      "debug"
+    ],
+    "Unit Testing": [
+      "unit testing",
+      "unit tests"
+    ],
+    "Integration Testing": [
+      "integration testing",
+      "integration tests"
+    ],
+    "Test Driven Development": [
+      "test driven development",
+      "test-driven development",
+      "tdd"
+    ],
+    "Software Testing": [
+      "software testing"
+    ],
+    "Design Patterns": [
+      "design patterns"
+    ],
+    "Clean Code": ["clean code"],
+    "SOLID Principles": [
+      "solid principles",
+      "solid principles of oop"
+    ],
+    "Code Quality": ["code quality"],
+    "Documentation": [
+      "technical documentation",
+      "documentation"
+    ],
+    "API Development": [
+      "api development"
+    ],
+    "API Testing": [
+      "api testing"
+    ],
+    "Performance Optimization": [
+      "performance optimization",
+      "performance tuning"
+    ]
+  },
+
+  "Cybersecurity": {
+    "Cybersecurity": [
+      "cybersecurity",
+      "cyber security"
+    ],
+    "Network Security": ["network security"],
+    "Application Security": ["application security"],
+    "Information Security": [
+      "information security",
+      "infosec"
+    ],
+    "Cryptography": ["cryptography"],
+    "Authentication": ["authentication"],
+    "Authorization": ["authorization"],
+    "OAuth": ["oauth"],
+    "JWT": ["jwt", "json web token"],
+    "SSL/TLS": [
+      "ssl",
+      "tls",
+      "ssl/tls"
+    ],
+    "Ethical Hacking": ["ethical hacking"],
+    "Penetration Testing": [
+      "penetration testing",
+      "penetration test"
+    ]
+  },
+
+  "Tools and Platforms": {
+    "Jupyter Notebook": [
+      "jupyter notebook",
+      "jupyter"
+    ],
+    "Google Colab": [
+      "google colab",
+      "colab"
+    ],
+    "VS Code": [
+      "vs code",
+      "visual studio code"
+    ],
+    "PyCharm": ["pycharm"],
+    "Anaconda": ["anaconda"],
+    "Postman": ["postman"],
+    "Streamlit": ["streamlit"],
+    "Power BI": ["power bi", "powerbi"],
+    "Tableau": ["tableau"],
+    "Excel": [
+      "microsoft excel",
+      "excel"
+    ],
+    "GitHub Codespaces": [
+      "github codespaces",
+      "codespaces"
+    ]
+  },
+
+  "Visualization and Business Intelligence": {
+    "Power BI": [
+      "power bi",
+      "powerbi"
+    ],
+    "Tableau": ["tableau"],
+    "Excel": [
+      "excel",
+      "microsoft excel"
+    ],
+    "Data Visualization": [
+      "data visualization",
+      "data visualisation"
+    ],
+    "Matplotlib": ["matplotlib"],
+    "Seaborn": ["seaborn"],
+    "Plotly": ["plotly"],
+    "Dash": ["dash plotly"],
+    "DAX": ["dax"],
+    "Power Query": ["power query"],
+    "Business Intelligence": [
+      "business intelligence",
+      "bi"
+    ],
+    "Dashboard Development": [
+      "dashboard development",
+      "dashboard design"
+    ]
+  },
+
+  "Mobile Development": {
+    "Android Development": [
+      "android development",
+      "android"
+    ],
+    "Android Studio": ["android studio"],
+    "Flutter": ["flutter"],
+    "React Native": [
+      "react native"
+    ],
+    "iOS Development": [
+      "ios development",
+      "ios"
+    ]
+  },
+
+  "Software Tools": {
+    "VS Code": [
+      "vs code",
+      "visual studio code"
+    ],
+    "Jupyter": [
+      "jupyter",
+      "jupyter notebook"
+    ],
+    "Google Colab": [
+      "google colab",
+      "colab"
+    ],
+    "Postman": ["postman"],
+    "Figma": ["figma"],
+    "Notion": ["notion"],
+    "LaTeX": ["latex"],
+    "Overleaf": ["overleaf"]
+  }
+}
